@@ -10,17 +10,20 @@ Conditional Access review inside a time-boxed engagement.
 ## Current Phase
 
 **Phase**: Phase 1 -- Publish
-**Status**: In Progress
-**Focus**: Initial commit and push of the v1.0 artifact set.
-**Next Steps**: Merge `claude-dev` to `main`, delete `claude-dev`, create the
-GitHub remote, push. Then update the blog post to point here.
+**Status**: Complete except for the blog post update, which is outside this
+repository.
+**Focus**: Published at https://github.com/cutaway-security/entra-ca-review on
+2026-07-25.
+**Next Steps**: Update the blog post to link to the repository, correct the
+`.psl` typo in it, and publish. Then the project waits for the next real
+engagement (Phase 2).
 **Blockers**: None.
 
 ## Phases
 
 ### Phase 1: Publish
 
-**Status**: In Progress
+**Status**: Complete
 
 - [x] Import `Export-ConditionalAccessAudit.ps1` unmodified
 - [x] Import the blog post draft to `background/`
@@ -28,14 +31,22 @@ GitHub remote, push. Then update the blog post to point here.
       interpretation caveats
 - [x] Write the Cutaway artifact set under `claude-dev/`
 - [x] `CLAUDE.md`, `LICENSE` (GPLv3), `.gitignore`
-- [ ] Commit on `claude-dev`, merge to `main`, delete `claude-dev`
-- [ ] Create the GitHub remote and push
-- [ ] Update the blog post to link to the repository
+- [x] Commit on `claude-dev`, merge to `main`, delete `claude-dev`
+- [x] Create the GitHub remote and push -- public at
+      `cutaway-security/entra-ca-review`, `main` only
+- [ ] Update the blog post to link to the repository, and correct
+      `Export-ConditionalAccessAudit.psl` to `.ps1` in it
 
 **Acceptance gate**: A reader reaching the repository cold can export their
 tenant's Conditional Access policies, run the script, and begin a review using
 only `README.md`. Verified by walking the README end to end against a real
 export without consulting any other document. (SUCCESS_CRITERIA.md BSC-03)
+
+**Gate status: NOT YET VERIFIED.** The artifacts are published, but nobody has
+walked the README against a live tenant export since it was written. The export
+procedure in particular is documented from Microsoft Learn, not from an executed
+run. First action of the next engagement is to execute it as written and correct
+whatever does not match. Do not treat Phase 1 as closed until that happens.
 
 ### Phase 2: Next engagement feedback
 

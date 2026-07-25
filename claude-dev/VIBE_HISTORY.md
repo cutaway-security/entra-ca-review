@@ -127,7 +127,14 @@ claude-dev/code-standards/powershell.md
 
 **Next session**
 
-Git operations remain: commit on `claude-dev`, merge to `main`, delete
-`claude-dev`, create the GitHub remote, push. Then the blog post gets updated to
-point at the repository. After that, the project waits for the next real
-engagement -- Phase 2 builds nothing speculatively.
+Published same day: `cutaway-security/entra-ca-review`, public, `main` only.
+
+Two things are open. The blog post needs a link to the repository and the `.psl`
+typo corrected before it publishes. And the Phase 1 acceptance gate is *not* met:
+the README's export procedure is documented from Microsoft Learn, not from an
+executed run, and nobody has walked the README end to end against a live tenant.
+Execute it on the next engagement and correct what does not match. Do not report
+Phase 1 closed before then.
+
+Otherwise the project waits for a real engagement -- Phase 2 builds nothing
+speculatively.

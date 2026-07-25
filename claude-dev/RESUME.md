@@ -6,12 +6,16 @@ Current-state snapshot. Overwritten as state changes. For the decision trail, re
 ## Current State
 
 **Date**: 2026-07-25
-**Branch**: `claude-dev` (to be merged to `main` and deleted)
-**Phase**: Phase 1 -- Publish
+**Branch**: `main` (only branch; `claude-dev` was used for init and deleted)
+**Remote**: https://github.com/cutaway-security/entra-ca-review (public)
+**Phase**: Phase 1 -- Publish, complete and pushed
 **Version**: 1.0
 
-The project is initialized and complete as scoped. All artifacts are written. The
-script is imported unmodified and frozen.
+The project is initialized, committed, and published. All artifacts are written.
+The script is imported unmodified and frozen.
+
+One gate remains open: nobody has walked the README end to end against a live
+tenant export since it was written. See PLAN.md Phase 1 acceptance gate.
 
 ## What Was Accomplished
 
@@ -28,9 +32,12 @@ script is imported unmodified and frozen.
   SUCCESS_CRITERIA, ARCHITECTURE, PLAN, RESUME, TEST_ENVIRONMENT, VIBE_HISTORY.
 - `CLAUDE.md`, GPLv3 `LICENSE`, and `.gitignore` in place.
 
+- Committed on `claude-dev`, moved to `main`, `claude-dev` deleted. Published
+  public at `cutaway-security/entra-ca-review`.
+
 ## In Progress
 
-Nothing. Phase 1 authoring is complete; only the git operations remain.
+Nothing in this repository.
 
 ## Blockers
 
@@ -38,13 +45,11 @@ None.
 
 ## Next Steps
 
-1. Commit the artifact set on `claude-dev`.
-2. Merge `claude-dev` into `main`.
-3. Delete the `claude-dev` branch, local and remote.
-4. Create the GitHub remote under the Cutaway Security organization and push
-   `main`.
-5. Update the blog post draft to link to the repository, then finalize and
-   publish it.
+1. Update the blog post draft to link to the repository. Correct
+   `Export-ConditionalAccessAudit.psl` to `.ps1` in it. Then finalize and publish.
+2. On the next real engagement, execute the README's export procedure as written
+   and correct anything that does not match. This closes the Phase 1 acceptance
+   gate, which is currently open.
 
 ## Open Questions
 
