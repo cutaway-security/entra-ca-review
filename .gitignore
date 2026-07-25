@@ -1,0 +1,35 @@
+*.key.txt
+*.key.txt.bak
+*.key.txt.old
+*.key.txt~
+
+# Engagement data -- never commit client tenant configuration or analysis output.
+# Exported Conditional Access policy JSON, the generated CSV, and the annotated
+# working spreadsheet are all client data (REQUIREMENTS.md SR-01, DR-03).
+# The *.json rule is a blanket safety net: this repository ships no JSON. If a
+# synthetic example set is ever added (OQ-1), add an explicit negation for that
+# path -- do not relax this rule.
+*.json
+*.csv
+*.xlsx
+*.xls
+CAPolicies/
+policies/
+export/
+exports/
+runs/
+out/
+results/
+claude-dev/results/
+claude-dev/*.local
+claude-dev/*.local.*
+claude-dev/*.local/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
